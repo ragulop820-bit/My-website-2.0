@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    header h2 {
+      color: goldenrod;
+      margin: 0;
+    }
+
+    .menu {
+      position: relative;
+    }
+
+    .menu button {
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .menu-options {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 40px;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .menu-options a {
+      display: block;
+      padding: 10px 20px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    .menu-options a:hover {
+      background: #f0f0f0;
+    }
+
+    main {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(255, 255, 255, 0.8);
+      margin: 40px;
+      border-radius: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: goldenrod;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #d4a017;
+    }
+
+    #files {
+      display: none;
+      margin-top: 30px;
+      text-align: left;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #files ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #files li {
+      background: #f9f9f9;
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+    }
+
+    #files a {
+      text-decoration: none;
+      color: goldenrod;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border-top: 1px solid #ddd;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2>Ragul's web</h2>
+    <div class="menu">
+      <button onclick="toggleMenu()">⋮</button>
+      <div class="menu-options" id="menuOptions">
+        <a href="#">Home</a>
+        <a href="#">Syllabus</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <h1>𝚎𝚗𝚐𝚒𝚗𝚎𝚎𝚛𝚒𝚗𝚐 𝚜𝚝𝚞𝚍𝚎𝚗𝚝𝚜 𝚊𝚕𝚕 𝚖𝚊𝚝𝚎𝚛𝚒𝚊𝚕𝚜 𝚑𝚎𝚛𝚎</h1>
+
+    <a href="#" class="btn" onclick="showFiles()">2021 Regulations</a>
+
+    <!-- Files Section -->
+    <div id="files">
+      <h2>2021 Regulation Files</h2>
+      <ul>
+        <li>
+          <a href="https://drive.google.com/file/d/19b352oAgGRFk7dG7ZKlURmxuoBQoSRRS/view?usp=drivesdk" target="_blank">
+            Chemistry Syllabus (PDF)
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1AgD3gCUe7fzY_TSIOOEvli1v85rc17UY/view?usp=drivesdk" target="_blank">
+            Maths Syllabus (PDF)
+          </a>
+        </li>
+      </ul>
+
+      <!-- Important Questions Section -->
+      <h2>Important Questions</h2>
+      <ul>
+        <li>
+          <a href="https://drive.google.com/file/d/1z9YeXQ2l9NpPU8kt_3YE_QNJHOTgFt5P/view?usp=drivesdk" target="_blank">
+            Engineering Chemistry – Important Questions
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1wodRwPWpgC66zcmisMmdrQVDNZFbDB3E/view?usp=drivesdk" target="_blank">
+            Engineering Mathematics – Important Questions
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1xIHqWtYwSRKnx7JeOeRgXTupWYO_2q_L/view?usp=drivesdk" target="_blank">
+            Python – Important Questions
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1wtUageZ7EIVAUgRjFbBxPtk79me7JOwd/view?usp=drivesdk" target="_blank">
+            Engineering Physics – Important Questions
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1wtUageZ7EIVAUgRjFbBxPtk79me7JOwd/view?usp=drivesdk" target="_blank">
+            Professional English – Important Questions
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>IG: rag._.str_05</p>
+    <p>Email: ragul36690n@gmail.com</p>
+    <p>Cell: 8940190698</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("menuOptions").style.display =
+        document.getElementById("menuOptions").style.display === "block" ? "none" : "block";
+    }
+
+    function showFiles() {
+      document.getElementById("files").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
